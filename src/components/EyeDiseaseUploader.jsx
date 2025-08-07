@@ -32,7 +32,7 @@ function EyeDisease() {
 
     try {
       setLoading(true);
-      const res = await axios.post('https://b-3u7x.onrender.com/predict', formData);
+      const res = await axios.post('https://b-1-pasi.onrender.com/predict', formData);
       setResult(res.data);
       setError(null);
     } catch (err) {
